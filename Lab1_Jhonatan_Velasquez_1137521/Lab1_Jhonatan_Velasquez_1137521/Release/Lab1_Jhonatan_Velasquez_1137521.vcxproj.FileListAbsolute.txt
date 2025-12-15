@@ -1,0 +1,2 @@
+C:\Users\jvela\source\repos\Lab1_Jhonatan_Velasquez_1137521\Lab1_Jhonatan_Velasquez_1137521\Release\Lab1JhonatanVelasquez1137521.MyForm.resources
+C:\Users\jvela\source\repos\Lab1_Jhonatan_Velasquez_1137521\Lab1_Jhonatan_Velasquez_1137521\Release\Lab1_Jhonatan_Velasquez_1137521.vcxproj.GenerateResource.cache
